@@ -3,7 +3,6 @@
     "id": 19,
     "name": "EazyData API",
     "url": "https://cn.eazydata.org/sign-up?aff=WYlj",
-    "category": "free",
     "models": [
       "deepseek",
       "claude",
@@ -25,7 +24,6 @@
     "id": 18,
     "name": "幻成api",
     "url": "https://api.hcnsec.cn/sign-up?aff=IyN6",
-    "category": "free",
     "models": [
       "deepseek",
       "glm",
@@ -46,7 +44,6 @@
     "id": 92,
     "name": "AI福利站(需邀请码！）",
     "url": "https://apifuli.com",
-    "category": "free",
     "models": [
       "gpt",
       "生图"
@@ -65,7 +62,6 @@
     "id": 82,
     "name": "星驰公益",
     "url": "https://xingchiapi.com/register?aff=L6ZQZDKMFK3E",
-    "category": "free",
     "models": [
       "gpt-6.1-sol"
     ],
@@ -83,7 +79,6 @@
     "id": 34,
     "name": "CCMax Cloud",
     "url": "https://www.useccmax.com/sign-up?aff=Auy0",
-    "category": "free",
     "models": [
       "claude",
       "Gemini",
@@ -104,7 +99,6 @@
     "id": 100,
     "name": "1亿寻求者",
     "url": "https://100milionseek.top/?ref=wxwhs16a",
-    "category": "free",
     "models": [
       "deepseek"
     ],
@@ -122,7 +116,6 @@
     "id": 98,
     "name": "吾爱破解api",
     "url": "https://aiapi.52pojie.xyz/sign-up?aff=noV9",
-    "category": "free",
     "models": [],
     "price": "",
     "quota": "20元+50元",
@@ -138,7 +131,6 @@
     "id": 97,
     "name": "星见雅",
     "url": "https://new.xinjianya.top/register?aff=41AF",
-    "category": "free",
     "models": [
       "deepseek",
       "gemini",
@@ -158,7 +150,6 @@
     "id": 95,
     "name": "sll 公益",
     "url": "https://sll.asia/?inv=22663B65",
-    "category": "free",
     "models": [],
     "price": "",
     "quota": "5元",
@@ -174,7 +165,6 @@
     "id": 99,
     "name": "DoCode",
     "url": "https://docode.cc/register?aff=qZNC",
-    "category": "free",
     "models": [
       "deepseek",
       "gpt",
@@ -196,7 +186,6 @@
     "id": 104,
     "name": "OpenMinds 公益站",
     "url": "https://openminds.one/register?aff=EAJE8HBEH7GR",
-    "category": "free",
     "models": [
       "gpt"
     ],
@@ -214,7 +203,6 @@
     "id": 105,
     "name": "Numes",
     "url": "https://numes.ai/",
-    "category": "free",
     "models": [
       "deepseek",
       "glm"
@@ -233,7 +221,6 @@
     "id": 101,
     "name": "飞机机器人注册",
     "url": "https://sub.omniai.cc/register?",
-    "category": "free",
     "models": [
       "gpt"
     ],
@@ -251,7 +238,6 @@
     "id": 106,
     "name": "￼ Velunqi",
     "url": "https://velunqi.asia/sign-up?aff=Bovx",
-    "category": "free",
     "models": [
       "deepseek",
       "glm"
@@ -270,7 +256,6 @@
     "id": 102,
     "name": "CM公益站",
     "url": "https://api.chengmo.cc.cd/",
-    "category": "free",
     "models": [
       "deepseek",
       "gpt",
@@ -291,7 +276,6 @@
     "id": 103,
     "name": "Pomelo",
     "url": "https://api.67.si/",
-    "category": "free",
     "models": [
       "gpt",
       "grok",
@@ -311,7 +295,6 @@
     "id": 107,
     "name": "vyceai(需关联）",
     "url": "https://vyceai.com/signup?ref=VYCE_CUSRN3",
-    "category": "free",
     "models": [
       "deepseek",
       "glm"
