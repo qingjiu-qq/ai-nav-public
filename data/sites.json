@@ -1,665 +1,347 @@
 [
- {
-  "id": 23,
-  "name": "小米AI",
-  "url": "https://platform.xiaomimimo.com?ref=WGPVQ5",
-  "category": "official",
-  "models": [
-   "MIMO"
-  ],
-  "price": "",
-  "quota": "10元",
-  "note": "小米官方顶尖模型 MiMo V2.6 ，通过我的邀请码注册：双方各得 ¥10 API 体验金 + 首单 9 折。 体验金 40 天有效",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.8,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 19,
-  "name": "EazyData API",
-  "url": "https://cn.eazydata.org/sign-up?aff=WYlj",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "claude",
-   "gpt",
-   "glm",
-   "Gemini"
-  ],
-  "price": "",
-  "quota": "10元+50元",
-  "note": "注册就送10元+50元deepseek免费额度，延迟平稳",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 4.3,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 24,
-  "name": "基元律动",
-  "url": "https://tokenrhythm.studio/",
-  "category": "official",
-  "models": [
-   "deepseek",
-   "glm",
-   "mimo",
-   "qwen"
-  ],
-  "price": "官方价格",
-  "quota": "18元/实名",
-  "note": "充值最高享 50%加量，满 10 元赠 25% · 满 50 元赠 50%；注册实名送18元",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 4.3,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 22,
-  "name": "智谱官方",
-  "url": "https://www.bigmodel.cn/invite?icode=kcEKY2jpwjztrsGdNWDEdnHEaazDlIZGj9HxftzTbt4%3D",
-  "category": "official",
-  "models": [
-   "glm"
-  ],
-  "price": "",
-  "quota": "2000万token",
-  "note": "智谱新一代旗舰模型 GLM-5.3 已上线， 在推理、代码、智能体综合能力达到开源模型 SOTA 水平,注册即可获得 2000万Tokens 大礼包",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.7,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 18,
-  "name": "幻成api",
-  "url": "https://api.hcnsec.cn/sign-up?aff=IyN6",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "glm",
-   "MiniMax",
-   "qwen"
-  ],
-  "price": "",
-  "quota": "26600元",
-  "note": "带邀请码注册就送26600元，免费通道速度较差，不定时开放余额兑换svip通道（随机）",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.3,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 20,
-  "name": "GINKA API",
-  "url": "https://api.ginka.cloud/sign-up?aff=kiw7",
-  "category": "paid",
-  "models": [
-   "deepseek",
-   "gpt满血",
-   "gemini",
-   "image"
-  ],
-  "price": "0.08×国模,0.08×GPT分组",
-  "quota": "每天50亿(累充50元)",
-  "note": "支持较多模型，低倍率0.08×deepseek、0.08×GPT分组等等，每天还有50亿免费额度(累充50元)；充值返利3%\n目前炸缓存，价格比官方贵不推荐！",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.5,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 92,
-  "name": "AI福利站(需邀请码！）",
-  "url": "https://apifuli.com",
-  "category": "free",
-  "models": [
-   "gpt",
-   "生图"
-  ],
-  "price": "",
-  "quota": "50元",
-  "note": "无充值接口，注册就送50元，0.01倍的gpt\n可跑百亿token\n\n！新注册需进群找管理要邀请码！",
-  "paywall": 1,
-  "hits": "live",
-  "rating": 5.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 35,
-  "name": "人工智能",
-  "url": "https://discovery.intern-ai.org.cn/token-plan/home?tabIndex=2",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "glm",
-   "kimi等"
-  ],
-  "price": "",
-  "quota": "10000额度/月",
-  "note": "目前注册就送10000额度，每月刷新，实测能跑1400次deepseek-4.1flash1017，后续可能会停止赠送",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 4.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 82,
-  "name": "星驰公益",
-  "url": "https://xingchiapi.com/register?aff=L6ZQZDKMFK3E",
-  "category": "free",
-  "models": [
-   "gpt-6.1-sol"
-  ],
-  "price": "免费",
-  "quota": "300元/每次签到",
-  "note": "公益站点，每天签到300额度，测试速度还行\n每个会话限105步，满了需压缩或重开会话使用，可让DSH解决",
-  "paywall": 1,
-  "hits": "live",
-  "rating": 5.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 31,
-  "name": "She API",
-  "url": "https://www.sheapi.top/sign-up?aff=fVG2",
-  "category": "paid",
-  "models": [
-   "gpt特惠",
-   "deepseek",
-   "claude特惠",
-   "gemini",
-   "glm",
-   "kimi",
-   "grok",
-   "image"
-  ],
-  "price": "0.03*gpt，0.08*claude，0.07*deepseek,0.07*glm，生图0.04元/张",
-  "quota": "1元-走邀请码",
-  "note": "站点余额支持流通、转让；超低价、高速率、每天可签到几毛钱；",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.5,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 32,
-  "name": "白鹿API",
-  "url": "https://bailucode.com/auth/register?invite=INV-LQNY-BUYN-BL2H",
-  "category": "free",
-  "models": [],
-  "price": "",
-  "quota": "1000Credits +1000 万 API Tokens",
-  "note": "武汉白鹿自研开放平台，无充值入口，互邀每天领额度，带多模态与编码\n每天可领1000万免费额度，自动分组速度稳定",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 27,
-  "name": "肖恩AI",
-  "url": "https://go.toter.me/register?code=WG7EWU",
-  "category": "paid",
-  "models": [
-   "deepseek",
-   "gemini",
-   "claude",
-   "Gemini 全系无限月卡",
-   "DeepSeek 无限月卡"
-  ],
-  "price": "最低100额度/次",
-  "quota": "8000额度",
-  "note": "注册送5000+3000额度，每天可签到可获得额度（1000+左右，当天有效）\n\n！！月卡套餐仅支持聊天使用！！",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.3,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 36,
-  "name": "Breeze语音API",
-  "url": "https://breezeblue.ai/zh?code=FTGEKS",
-  "category": "free",
-  "models": [
-   "多种音色"
-  ],
-  "price": "1积分/10字节",
-  "quota": "400积分/每天",
-  "note": "每天能领400积分，首月4.5元30000积分，有3个现成大肥鱼音色，其余音色声音也还不错；支持音色克隆",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 4.7,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 81,
-  "name": "esapi",
-  "url": "https://esapi.top",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "claude",
-   "gpt"
-  ],
-  "price": "免费,0.15×,0.1×",
-  "quota": "",
-  "note": "无免费额度，需充值使用，速率高，94t/s，成功率高",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 34,
-  "name": "CCMax Cloud",
-  "url": "https://www.useccmax.com/sign-up?aff=Auy0",
-  "category": "free",
-  "models": [
-   "claude",
-   "Gemini",
-   "Gpt",
-   "deepseek"
-  ],
-  "price": "1.5*(0.5*)，1.2*，0.8*，0.01",
-  "quota": "5元（不确定）",
-  "note": "注册5元（目前不确定）\ndeepseek模型0.01倍：\n输入$0.0059 / 1M\n输出$0.0206 / 1M\n缓存$0.00026 /1M\n\n注：单次请求限制0.5MB",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 1.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 26,
-  "name": "哈基咪API",
-  "url": "https://gemai.huchan.cn/sign-up?aff=QaXjz2PC",
-  "category": "paid",
-  "models": [
-   "deepseek",
-   "glm",
-   "gemini福利",
-   "kimi",
-   "grok"
-  ],
-  "price": "3元/次,4元/次，1元/次",
-  "quota": "100额度",
-  "note": "站点按次收费，走邀请码注册送100，延迟还行，1元可充200额度，预计最低0.001次哈基咪，1000次10元(最低款)",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 100,
-  "name": "1亿寻求者",
-  "url": "https://100milionseek.top/?ref=wxwhs16a",
-  "category": "free",
-  "models": [
-   "deepseek"
-  ],
-  "price": "",
-  "quota": "1亿/每天",
-  "note": "免费通行证：每分钟5个请求 · 并发5\n可花钱升级，档位：1美元、3美元、5美元、9美元",
-  "paywall": 1,
-  "hits": "live",
-  "rating": 4.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 37,
-  "name": "天基心API",
-  "url": "https://api.tianjixin.top/register?aff=Y48M3A8E38KY",
-  "category": "paid",
-  "models": [
-   "deepseek",
-   "Gpt",
-   "qwen",
-   "glm",
-   "kimi",
-   "Gemini"
-  ],
-  "price": "0.02×，0.03×，0.04×,0.04×，0.04×，0.045×",
-  "quota": "0.5元",
-  "note": "支持较多模型，倍率较低，最大0.1倍；生图模型0.01元/张，4K图0.09元/张",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.3,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 25,
-  "name": "Starport AI",
-  "url": "https://starport.openainotopen.com/register?aff=WWPMS764DDVR",
-  "category": "paid",
-  "models": [
-   "deepseek",
-   "grok",
-   "glm",
-   "gpt",
-   "gemini",
-   "kimi"
-  ],
-  "price": "0.25*deepseek,0.2*zhipu,0.07*gpt",
-  "quota": "",
-  "note": "邀请返利5%，站点支持余额退款，最低20起退",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.3,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 30,
-  "name": "晚晚舟",
-  "url": "https://wanwanzhou.top/register?aff=JC7XVD4H7N9S",
-  "category": "paid",
-  "models": [
-   "Claude",
-   "Gemini",
-   "Deepseek",
-   "GPT"
-  ],
-  "price": "0.25倍,0.6倍,0.01次,0.2倍",
-  "quota": "1元",
-  "note": "每邀请一人立赠 1r 额度（自动入账）+ 1 张专属补签卡 + 1 次抽奖机会，邀满10人可解锁每日签到",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.5,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 94,
-  "name": "MxyAPI中转",
-  "url": "https://mxygzs.top/",
-  "category": "paid",
-  "models": [
-   "deepseek",
-   "gpt"
-  ],
-  "price": "",
-  "quota": "联系管理员领测试额度",
-  "note": "主营deepseek,主流大肥鱼专用 ",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.3,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 39,
-  "name": "鸡出没(有视频模型)",
-  "url": "https://xcmapi.org/register?aff=59Y3MMZBM82C",
-  "category": "paid",
-  "models": [
-   "cluade",
-   "DeepSeek",
-   "Gpt",
-   "图片",
-   "视频"
-  ],
-  "price": "0.12，0.12，0.1，0.05/张,最低0.7/条",
-  "quota": "",
-  "note": "无赠送余额，充满1元开启签到，每使用10元、100元可抽奖一次",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 79,
-  "name": "小白兔",
-  "url": "https://api.xiaobaituai.cn/register?aff=J66Q2LR9CFU3",
-  "category": "paid",
-  "models": [
-   "deepseek",
-   "gpt",
-   "高智claude",
-   "Gemini-4-argon"
-  ],
-  "price": "0.14,0.09,0.4,0.4",
-  "quota": "5元",
-  "note": "注册送5元，缓存有90%",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 77,
-  "name": "YOYOModel",
-  "url": "https://yoyomodel.com",
-  "category": "paid",
-  "models": [
-   "gtp测试",
-   "gpt",
-   "claude满血",
-   "deepseek"
-  ],
-  "price": "0.03,0.08,0.1",
-  "quota": "1",
-  "note": "全站模型不降智，要口碑，自建号池，后续模型正在建号池中！！！\n站长：最低充值10元",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 2.5,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 98,
-  "name": "吾爱破解api",
-  "url": "https://aiapi.52pojie.xyz/sign-up?aff=noV9",
-  "category": "free",
-  "models": [],
-  "price": "",
-  "quota": "20元+50元",
-  "note": "注册送20元，带邀请码注册额外送50\n模型广场看了一遍，一般\n",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 1.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 97,
-  "name": "星见雅",
-  "url": "https://new.xinjianya.top/register?aff=41AF",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "gemini",
-   "gpt"
-  ],
-  "price": "",
-  "quota": "每日签到大额",
-  "note": "github或社区注册",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 95,
-  "name": "sll 公益",
-  "url": "https://sll.asia/?inv=22663B65",
-  "category": "free",
-  "models": [],
-  "price": "",
-  "quota": "5元",
-  "note": "注册送5元，每天签到（目前不开）\n",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 99,
-  "name": "DoCode",
-  "url": "https://docode.cc/register?aff=qZNC",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "gpt",
-   "claude",
-   "gemini",
-   "grok"
-  ],
-  "price": "",
-  "quota": "100元",
-  "note": "无邀请码注册只有50额度，有邀请码注册有 100额度\n\n！站点加载很慢！",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 1.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 104,
-  "name": "OpenMinds 公益站",
-  "url": "https://openminds.one/register?aff=EAJE8HBEH7GR",
-  "category": "free",
-  "models": [
-   "gpt"
-  ],
-  "price": "",
-  "quota": "200元/每天",
-  "note": "用的越多，每天额度就越多",
-  "paywall": 1,
-  "hits": "live",
-  "rating": 4.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 105,
-  "name": "Numes",
-  "url": "https://numes.ai/",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "glm"
-  ],
-  "price": "",
-  "quota": "",
-  "note": "拥有免费通道，github注册",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 2.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 101,
-  "name": "飞机机器人注册",
-  "url": "https://sub.omniai.cc/register?",
-  "category": "free",
-  "models": [
-   "gpt"
-  ],
-  "price": "",
-  "quota": "888元",
-  "note": "邀请一个送1000，飞机机器人注册，复制跳转链接前往飞机注册",
-  "paywall": 1,
-  "hits": "live",
-  "rating": 0.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 106,
-  "name": "￼ Velunqi",
-  "url": "https://velunqi.asia/sign-up?aff=Bovx",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "glm"
-  ],
-  "price": "",
-  "quota": "10元+20元",
-  "note": "每日签到可得少量余额，运营额外送20元",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 3.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 102,
-  "name": "CM公益站",
-  "url": "https://api.chengmo.cc.cd/",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "gpt",
-   "claude",
-   "gemini"
-  ],
-  "price": "",
-  "quota": "每日签到",
-  "note": "每日签到获得额度，只允许LinuxDo注册\n未测试",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 0.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 103,
-  "name": "Pomelo",
-  "url": "https://api.67.si/",
-  "category": "free",
-  "models": [
-   "gpt",
-   "grok",
-   "qwen"
-  ],
-  "price": "",
-  "quota": "每日签到",
-  "note": "Linux Do信任等级需≥1方可注册\n未测试",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 0.0,
-  "launched": null,
-  "verified": 1
- },
- {
-  "id": 107,
-  "name": "vyceai(需关联）",
-  "url": "https://vyceai.com/signup?ref=VYCE_CUSRN3",
-  "category": "free",
-  "models": [
-   "deepseek",
-   "glm"
-  ],
-  "price": "",
-  "quota": "40元",
-  "note": "每天额度1000万，每日签到10元\n\n！需要关联Discord账号！",
-  "paywall": 0,
-  "hits": "live",
-  "rating": 0.0,
-  "launched": null,
-  "verified": 1
- }
+  {
+    "id": 19,
+    "name": "EazyData API",
+    "url": "https://cn.eazydata.org/sign-up?aff=WYlj",
+    "category": "free",
+    "models": [
+      "deepseek",
+      "claude",
+      "gpt",
+      "glm",
+      "Gemini"
+    ],
+    "price": "",
+    "quota": "10元+50元",
+    "note": "注册就送10元+50元deepseek免费额度，延迟平稳",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 4.3,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "邮箱注册（以注册页实际要求为准）"
+  },
+  {
+    "id": 18,
+    "name": "幻成api",
+    "url": "https://api.hcnsec.cn/sign-up?aff=IyN6",
+    "category": "free",
+    "models": [
+      "deepseek",
+      "glm",
+      "MiniMax",
+      "qwen"
+    ],
+    "price": "",
+    "quota": "26600元",
+    "note": "带邀请码注册就送26600元，免费通道速度较差，不定时开放余额兑换svip通道（随机）",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 3.3,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "需邀请码注册"
+  },
+  {
+    "id": 92,
+    "name": "AI福利站(需邀请码！）",
+    "url": "https://apifuli.com",
+    "category": "free",
+    "models": [
+      "gpt",
+      "生图"
+    ],
+    "price": "",
+    "quota": "50元",
+    "note": "无充值接口，注册就送50元，0.01倍的gpt\n可跑百亿token\n\n！新注册需进群找管理要邀请码！",
+    "paywall": 1,
+    "hits": "live",
+    "rating": 5.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "需进群联系管理员获取邀请码"
+  },
+  {
+    "id": 82,
+    "name": "星驰公益",
+    "url": "https://xingchiapi.com/register?aff=L6ZQZDKMFK3E",
+    "category": "free",
+    "models": [
+      "gpt-6.1-sol"
+    ],
+    "price": "免费",
+    "quota": "300元/每次签到",
+    "note": "公益站点，每天签到300额度，测试速度还行\n每个会话限105步，满了需压缩或重开会话使用，可让DSH解决",
+    "paywall": 1,
+    "hits": "live",
+    "rating": 5.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "注册后签到领取额度（其他要求以站点为准）"
+  },
+  {
+    "id": 36,
+    "name": "Breeze语音API",
+    "url": "https://breezeblue.ai/zh?code=FTGEKS",
+    "category": "free",
+    "models": [
+      "多种音色"
+    ],
+    "price": "1积分/10字节",
+    "quota": "400积分/每天",
+    "note": "每天能领400积分，首月4.5元30000积分，有3个现成大肥鱼音色，其余音色声音也还不错；支持音色克隆",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 4.7,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "注册账号领取积分；使用前核对当前规则"
+  },
+  {
+    "id": 34,
+    "name": "CCMax Cloud",
+    "url": "https://www.useccmax.com/sign-up?aff=Auy0",
+    "category": "free",
+    "models": [
+      "claude",
+      "Gemini",
+      "Gpt",
+      "deepseek"
+    ],
+    "price": "1.5*(0.5*)，1.2*，0.8*，0.01",
+    "quota": "5元（不确定）",
+    "note": "注册5元（目前不确定）\ndeepseek模型0.01倍：\n输入$0.0059 / 1M\n输出$0.0206 / 1M\n缓存$0.00026 /1M\n\n注：单次请求限制0.5MB",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 1.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "普通注册；赠送额度当前待核实"
+  },
+  {
+    "id": 100,
+    "name": "1亿寻求者",
+    "url": "https://100milionseek.top/?ref=wxwhs16a",
+    "category": "free",
+    "models": [
+      "deepseek"
+    ],
+    "price": "",
+    "quota": "1亿/每天",
+    "note": "免费通行证：每分钟5个请求 · 并发5\n可花钱升级，档位：1美元、3美元、5美元、9美元",
+    "paywall": 1,
+    "hits": "live",
+    "rating": 4.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "普通注册；有请求频率限制"
+  },
+  {
+    "id": 98,
+    "name": "吾爱破解api",
+    "url": "https://aiapi.52pojie.xyz/sign-up?aff=noV9",
+    "category": "free",
+    "models": [],
+    "price": "",
+    "quota": "20元+50元",
+    "note": "注册送20元，带邀请码注册额外送50\n模型广场看了一遍，一般\n",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 1.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "普通注册；邀请码可获额外额度"
+  },
+  {
+    "id": 97,
+    "name": "星见雅",
+    "url": "https://new.xinjianya.top/register?aff=41AF",
+    "category": "free",
+    "models": [
+      "deepseek",
+      "gemini",
+      "gpt"
+    ],
+    "price": "",
+    "quota": "每日签到大额",
+    "note": "github或社区注册",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 3.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "GitHub 或社区账号注册"
+  },
+  {
+    "id": 95,
+    "name": "sll 公益",
+    "url": "https://sll.asia/?inv=22663B65",
+    "category": "free",
+    "models": [],
+    "price": "",
+    "quota": "5元",
+    "note": "注册送5元，每天签到（目前不开）\n",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 3.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "普通注册；每日签到当前是否开放待核实"
+  },
+  {
+    "id": 99,
+    "name": "DoCode",
+    "url": "https://docode.cc/register?aff=qZNC",
+    "category": "free",
+    "models": [
+      "deepseek",
+      "gpt",
+      "claude",
+      "gemini",
+      "grok"
+    ],
+    "price": "",
+    "quota": "100元",
+    "note": "无邀请码注册只有50额度，有邀请码注册有 100额度\n\n！站点加载很慢！",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 1.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "普通注册；邀请码影响赠送额度"
+  },
+  {
+    "id": 104,
+    "name": "OpenMinds 公益站",
+    "url": "https://openminds.one/register?aff=EAJE8HBEH7GR",
+    "category": "free",
+    "models": [
+      "gpt"
+    ],
+    "price": "",
+    "quota": "200元/每天",
+    "note": "用的越多，每天额度就越多",
+    "paywall": 1,
+    "hits": "live",
+    "rating": 4.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "普通注册；额度规则以站点为准"
+  },
+  {
+    "id": 105,
+    "name": "Numes",
+    "url": "https://numes.ai/",
+    "category": "free",
+    "models": [
+      "deepseek",
+      "glm"
+    ],
+    "price": "",
+    "quota": "",
+    "note": "拥有免费通道，github注册",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 2.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "GitHub 注册"
+  },
+  {
+    "id": 101,
+    "name": "飞机机器人注册",
+    "url": "https://sub.omniai.cc/register?",
+    "category": "free",
+    "models": [
+      "gpt"
+    ],
+    "price": "",
+    "quota": "888元",
+    "note": "邀请一个送1000，飞机机器人注册，复制跳转链接前往飞机注册",
+    "paywall": 1,
+    "hits": "live",
+    "rating": 0.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "需通过飞机机器人注册流程"
+  },
+  {
+    "id": 106,
+    "name": "￼ Velunqi",
+    "url": "https://velunqi.asia/sign-up?aff=Bovx",
+    "category": "free",
+    "models": [
+      "deepseek",
+      "glm"
+    ],
+    "price": "",
+    "quota": "10元+20元",
+    "note": "每日签到可得少量余额，运营额外送20元",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 3.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "普通注册；运营赠送规则以站点为准"
+  },
+  {
+    "id": 102,
+    "name": "CM公益站",
+    "url": "https://api.chengmo.cc.cd/",
+    "category": "free",
+    "models": [
+      "deepseek",
+      "gpt",
+      "claude",
+      "gemini"
+    ],
+    "price": "",
+    "quota": "每日签到",
+    "note": "每日签到获得额度，只允许LinuxDo注册\n未测试",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 0.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "仅限 Linux DO 用户注册"
+  },
+  {
+    "id": 103,
+    "name": "Pomelo",
+    "url": "https://api.67.si/",
+    "category": "free",
+    "models": [
+      "gpt",
+      "grok",
+      "qwen"
+    ],
+    "price": "",
+    "quota": "每日签到",
+    "note": "Linux Do信任等级需≥1方可注册\n未测试",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 0.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "Linux DO 信任等级需 ≥1"
+  },
+  {
+    "id": 107,
+    "name": "vyceai(需关联）",
+    "url": "https://vyceai.com/signup?ref=VYCE_CUSRN3",
+    "category": "free",
+    "models": [
+      "deepseek",
+      "glm"
+    ],
+    "price": "",
+    "quota": "40元",
+    "note": "每天额度1000万，每日签到10元\n\n！需要关联Discord账号！",
+    "paywall": 0,
+    "hits": "live",
+    "rating": 0.0,
+    "launched": null,
+    "verified": 1,
+    "registration_requirement": "需关联 Discord 账号"
+  }
 ]
