@@ -80,24 +80,6 @@
     "registration_requirement": "注册后签到领取额度（其他要求以站点为准）"
   },
   {
-    "id": 36,
-    "name": "Breeze语音API",
-    "url": "https://breezeblue.ai/zh?code=FTGEKS",
-    "category": "free",
-    "models": [
-      "多种音色"
-    ],
-    "price": "1积分/10字节",
-    "quota": "400积分/每天",
-    "note": "每天能领400积分，首月4.5元30000积分，有3个现成大肥鱼音色，其余音色声音也还不错；支持音色克隆",
-    "paywall": 0,
-    "hits": "live",
-    "rating": 4.7,
-    "launched": null,
-    "verified": 1,
-    "registration_requirement": "注册账号领取积分；使用前核对当前规则"
-  },
-  {
     "id": 34,
     "name": "CCMax Cloud",
     "url": "https://www.useccmax.com/sign-up?aff=Auy0",
