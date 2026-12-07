@@ -41,41 +41,6 @@
     "registration_requirement": "需邀请码注册"
   },
   {
-    "id": 92,
-    "name": "AI福利站(需邀请码！）",
-    "url": "https://apifuli.com",
-    "models": [
-      "gpt",
-      "生图"
-    ],
-    "price": "",
-    "quota": "50元",
-    "note": "无充值接口，注册就送50元，0.01倍的gpt\n可跑百亿token\n\n！新注册需进群找管理要邀请码！",
-    "paywall": 1,
-    "hits": "live",
-    "rating": 5.0,
-    "launched": null,
-    "verified": 1,
-    "registration_requirement": "需进群联系管理员获取邀请码"
-  },
-  {
-    "id": 82,
-    "name": "星驰公益",
-    "url": "https://xingchiapi.com/register?aff=L6ZQZDKMFK3E",
-    "models": [
-      "gpt-6.1-sol"
-    ],
-    "price": "免费",
-    "quota": "300元/每次签到",
-    "note": "公益站点，每天签到300额度，测试速度还行\n每个会话限105步，满了需压缩或重开会话使用，可让DSH解决",
-    "paywall": 1,
-    "hits": "live",
-    "rating": 5.0,
-    "launched": null,
-    "verified": 1,
-    "registration_requirement": "注册后签到领取额度（其他要求以站点为准）"
-  },
-  {
     "id": 34,
     "name": "CCMax Cloud",
     "url": "https://www.useccmax.com/sign-up?aff=Auy0",
@@ -94,23 +59,6 @@
     "launched": null,
     "verified": 1,
     "registration_requirement": "普通注册；赠送额度当前待核实"
-  },
-  {
-    "id": 100,
-    "name": "1亿寻求者",
-    "url": "https://100milionseek.top/?ref=wxwhs16a",
-    "models": [
-      "deepseek"
-    ],
-    "price": "",
-    "quota": "1亿/每天",
-    "note": "免费通行证：每分钟5个请求 · 并发5\n可花钱升级，档位：1美元、3美元、5美元、9美元",
-    "paywall": 1,
-    "hits": "live",
-    "rating": 4.0,
-    "launched": null,
-    "verified": 1,
-    "registration_requirement": "普通注册；有请求频率限制"
   },
   {
     "id": 98,
@@ -183,23 +131,6 @@
     "registration_requirement": "普通注册；邀请码影响赠送额度"
   },
   {
-    "id": 104,
-    "name": "OpenMinds 公益站",
-    "url": "https://openminds.one/register?aff=EAJE8HBEH7GR",
-    "models": [
-      "gpt"
-    ],
-    "price": "",
-    "quota": "200元/每天",
-    "note": "用的越多，每天额度就越多",
-    "paywall": 1,
-    "hits": "live",
-    "rating": 4.0,
-    "launched": null,
-    "verified": 1,
-    "registration_requirement": "普通注册；额度规则以站点为准"
-  },
-  {
     "id": 105,
     "name": "Numes",
     "url": "https://numes.ai/",
@@ -216,23 +147,6 @@
     "launched": null,
     "verified": 1,
     "registration_requirement": "GitHub 注册"
-  },
-  {
-    "id": 101,
-    "name": "飞机机器人注册",
-    "url": "https://sub.omniai.cc/register?",
-    "models": [
-      "gpt"
-    ],
-    "price": "",
-    "quota": "888元",
-    "note": "邀请一个送1000，飞机机器人注册，复制跳转链接前往飞机注册",
-    "paywall": 1,
-    "hits": "live",
-    "rating": 0.0,
-    "launched": null,
-    "verified": 1,
-    "registration_requirement": "需通过飞机机器人注册流程"
   },
   {
     "id": 106,
