@@ -9,7 +9,7 @@
 | 站点 | 注册要求 | 额度/说明 | 模型 | 注册 |
 | :-- | :-- | :-- | :-- | :-- |
 | **EazyData API** | 邮箱注册（以注册页实际要求为准） | 10元+50元 / 注册就送10元+50元deepseek免费额度，延迟平稳 | deepseek, claude, gpt, glm, Gemini | [注册 →](https://cn.eazydata.org/sign-up?aff=WYlj) |
-| **幻成api** | 需邀请码注册 | 26600元 / 带邀请码注册就送26600元，免费通道速度较差，不定时开放余额兑换svip通道（随机） | deepseek, glm, MiniMax, qwen | [注册 →](https://api.hcnsec.cn/sign-up?aff=IyN6) |
+| **幻成api** | 邮箱注册（按当前注册页要求） | 26600元 / 带邀请码注册就送26600元，免费通道速度较差，不定时开放余额兑换svip通道（随机） | deepseek, glm, MiniMax, qwen | [注册 →](https://api.hcnsec.cn/sign-up?aff=IyN6) |
 | **CCMax Cloud** | 普通注册；赠送额度当前待核实 | 5元（不确定） / 注册5元（目前不确定）；deepseek模型0.01倍：；输入$0.0059 / 1M；输出$0.0206 / 1M；缓存$0.00026 /1M；；注：单次请求限制0.5MB | claude, Gemini, Gpt, deepseek | [注册 →](https://www.useccmax.com/sign-up?aff=Auy0) |
 | **吾爱破解api** | 普通注册；邀请码可获额外额度 | 20元+50元 / 注册送20元，带邀请码注册额外送50；模型广场看了一遍，一般； |  | [注册 →](https://aiapi.52pojie.xyz/sign-up?aff=noV9) |
 | **星见雅** | GitHub 或社区账号注册 | 每日签到大额 / github或社区注册 | deepseek, gemini, gpt | [注册 →](https://new.xinjianya.top/register?aff=41AF) |
